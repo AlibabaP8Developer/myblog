@@ -49,6 +49,8 @@ bloggithub/
 │   └── style.css       # 样式
 ├── js/
 │   └── main.js         # 交互脚本
+├── assets/
+│   └── wechat-qr.png   # 微信二维码（合作联系用）
 └── README.md           # 说明文档
 ```
 
@@ -57,6 +59,7 @@ bloggithub/
 - 修改 `index.html` 中的个人信息、项目、经历等内容
 - 调整 `css/style.css` 中的 `:root` 变量可更换主题色
 - 头像可放在 `assets/` 目录并在 HTML 中引用
+- 微信号或二维码要换时，直接替换 `assets/wechat-qr.png` 即可，页面无需改动
 
 ## 技术栈
 

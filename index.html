@@ -30,6 +30,7 @@
         <li><a href="#experience">经历</a></li>
         <li><a href="#projects">项目</a></li>
         <li><a href="#opensource">开源</a></li>
+        <li><a href="#services">合作</a></li>
         <li><a href="#contact">联系</a></li>
       </ul>
     </nav>
@@ -44,9 +45,9 @@
           <h1 class="hero-title">
             <span class="gradient-text">李政航</span>
           </h1>
-          <p class="hero-subtitle">高级 Java 开发工程师 · AI 智能体架构 · 全栈实践者</p>
+          <p class="hero-subtitle">高级Java开发工程师 · 高级架构师 · AI智能体架构 · 全栈实践者</p>
           <p class="hero-desc">
-            8 年+ 企业级系统开发经验，深耕 Spring 生态与微服务架构。
+            8年+ 企业级系统开发经验，深耕 Spring 生态与微服务架构。
             近年聚焦 AI 智能体（AgentScope）、MCP 协议与企业级私有化部署，
             主导过小鹏汽车、中车四方等多个大型项目的技术攻坚。
           </p>
@@ -63,7 +64,7 @@
               <span class="stat-label">年开发经验</span>
             </div>
             <div class="stat">
-              <span class="stat-num">4</span>
+              <span class="stat-num">10+</span>
               <span class="stat-label">开源项目</span>
             </div>
             <div class="stat">
@@ -215,7 +216,16 @@
           <div class="timeline-item reveal">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
-              <span class="timeline-date">2024.10 — 至今</span>
+              <span class="timeline-date">2026.10 — 至今</span>
+              <h3>高级 Java 开发工程师</h3>
+              <p class="timeline-company">中国移动国际信息港</p>
+              <p>负责业务系统的研发与架构设计，推进 AI 智能体、MCP 工具链与企业级平台在真实业务场景中的落地，兼顾性能优化与技术方案评审。</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2024.10 — 2026.10</span>
               <h3>高级 Java 开发工程师</h3>
               <p class="timeline-company">北京瑞亚达科技有限公司</p>
               <p>主导 AI 项目、小鹏汽车原材料数据库、中车四方、重量库等核心项目，负责架构设计与技术难点攻坚，团队规模 5-6 人。</p>
@@ -329,53 +339,175 @@
       <div class="container">
         <h2 class="section-title">开源项目</h2>
         <p class="section-subtitle">Open Source on GitHub</p>
-        <div class="repo-grid">
-          <a href="https://github.com/jiangshang-dev/agentscope-agent-service" target="_blank" rel="noopener" class="repo-card reveal">
-            <div class="repo-header">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
-              <span class="repo-lang">Python</span>
-            </div>
-            <h3>agentscope-agent-service</h3>
-            <p>基于 AgentScope2 的垂直领域智能体开发 — Python 后端服务，支持 Agent 对话、Tool 调用与 MCP 协议。</p>
-          </a>
+        <div class="repo-group">
+          <div class="repo-group-head reveal">
+            <h3>可直接商用的项目</h3>
+            <p>业务闭环、能直接部署上线，支持按需二次开发与私有化部署。需要改造或部署，<a href="#services">点这里找我</a>。</p>
+          </div>
+          <div class="repo-grid">
+            <a href="https://github.com/jiangshang-dev/driver-exam" target="_blank" rel="noopener" class="repo-card repo-card-featured reveal">
+              <div class="repo-header">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
+                <span class="repo-lang">Java</span>
+                <span class="repo-flag">可商用</span>
+              </div>
+              <h3>driver-exam</h3>
+              <p>驾考通后端与管理后台：题库考试、交规视频与阿里云 VOD、积分商城与会员、AgentScope AI 助手、按钮级权限与代码生成。Apache 2.0，可直接用于商业项目。</p>
+              <div class="repo-tags"><span>Spring Boot</span><span>AgentScope</span><span>Redis</span><span>VOD</span></div>
+            </a>
 
-          <a href="https://github.com/jiangshang-dev/agentscope-vue-desktop" target="_blank" rel="noopener" class="repo-card reveal">
-            <div class="repo-header">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
-              <span class="repo-lang">JavaScript</span>
-            </div>
-            <h3>agentscope-vue-desktop</h3>
-            <p>AgentScope2 智能体桌面客户端前端，Vue3 + Electron 跨平台桌面应用。</p>
-          </a>
+            <a href="https://github.com/jiangshang-dev/drive-test-app" target="_blank" rel="noopener" class="repo-card repo-card-featured reveal">
+              <div class="repo-header">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
+                <span class="repo-lang">uni-app</span>
+                <span class="repo-flag">可商用</span>
+              </div>
+              <h3>drive-test-app</h3>
+              <p>驾考通移动端：一套代码跑 App、H5 与微信小程序，覆盖刷题、模拟考试、错题本、视频学习、AI 助手与积分商城，与后端配套即用。</p>
+              <div class="repo-tags"><span>Vue 3</span><span>TypeScript</span><span>Pinia</span><span>小程序</span></div>
+            </a>
 
-          <a href="https://github.com/jiangshang-dev/myvpn-desktop" target="_blank" rel="noopener" class="repo-card reveal">
-            <div class="repo-header">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
-              <span class="repo-lang">Java</span>
+            <div class="repo-card repo-card-featured reveal">
+              <div class="repo-header">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
+                <span class="repo-lang">Java / Vue</span>
+                <span class="repo-flag">可商用</span>
+              </div>
+              <h3>dinenova · 点餐系统</h3>
+              <p>扫码点餐全栈方案：门店、菜品、订单、会员与支付四端齐全，界面和流程都按真实门店跑过，可直接部署或按品牌需求二次开发。</p>
+              <div class="repo-tags"><span>Spring Boot</span><span>Vue 3</span><span>uni-app</span><span>多门店</span></div>
+              <div class="repo-links">
+                <a href="https://github.com/jiangshang-dev/dinenova" target="_blank" rel="noopener">后端服务</a>
+                <a href="https://github.com/jiangshang-dev/dinenova-views" target="_blank" rel="noopener">管理后台</a>
+                <a href="https://github.com/jiangshang-dev/dinenova-admin-uniapp" target="_blank" rel="noopener">移动管理端</a>
+                <a href="https://github.com/jiangshang-dev/dinenova-uniapp" target="_blank" rel="noopener">用户端</a>
+              </div>
             </div>
-            <h3>myvpn-desktop</h3>
-            <p>VPN 客户端 + 服务管理后台，类似快连 VPN，包含前后端与管理后台完整解决方案。</p>
-          </a>
 
-          <a href="https://github.com/jiangshang-dev/redis-manager-desktop" target="_blank" rel="noopener" class="repo-card reveal">
-            <div class="repo-header">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
-              <span class="repo-lang">TypeScript</span>
-            </div>
-            <h3>redis-manager-desktop</h3>
-            <p>Redis 连接管理桌面工具，支持多实例管理、数据浏览与可视化操作。</p>
-          </a>
+            <a href="https://github.com/jiangshang-dev/compay" target="_blank" rel="noopener" class="repo-card repo-card-featured reveal">
+              <div class="repo-header">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
+                <span class="repo-lang">Vue 3</span>
+                <span class="repo-flag">模板</span>
+              </div>
+              <h3>compay</h3>
+              <p>企业官网模板：首页、产品、方案、案例、新闻、招聘、联系全部就位，文案集中在 src/data，换掉示例数据即可上线。</p>
+              <div class="repo-tags"><span>Vue 3</span><span>Vite</span><span>官网</span><span>响应式</span></div>
+            </a>
+          </div>
         </div>
+
+        <div class="repo-group">
+          <div class="repo-group-head reveal">
+            <h3>工具与脚手架</h3>
+            <p>日常开发沉淀下来的桌面工具与中间层服务，可以直接拿去改。</p>
+          </div>
+          <div class="repo-grid">
+            <a href="https://github.com/jiangshang-dev/agentscope-agent-service" target="_blank" rel="noopener" class="repo-card reveal">
+              <div class="repo-header">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
+                <span class="repo-lang">Python</span>
+              </div>
+              <h3>agentscope-agent-service</h3>
+              <p>基于 AgentScope2 的垂直领域智能体开发 — Python 后端服务，支持 Agent 对话、Tool 调用与 MCP 协议。</p>
+            </a>
+
+            <a href="https://github.com/jiangshang-dev/agentscope-vue-desktop" target="_blank" rel="noopener" class="repo-card reveal">
+              <div class="repo-header">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
+                <span class="repo-lang">JavaScript</span>
+              </div>
+              <h3>agentscope-vue-desktop</h3>
+              <p>AgentScope2 智能体桌面客户端前端，Vue3 + Electron 跨平台桌面应用。</p>
+            </a>
+
+            <a href="https://github.com/jiangshang-dev/myvpn-desktop" target="_blank" rel="noopener" class="repo-card reveal">
+              <div class="repo-header">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
+                <span class="repo-lang">Java</span>
+              </div>
+              <h3>myvpn-desktop</h3>
+              <p>VPN 客户端 + 服务管理后台，包含前后端与管理后台完整解决方案。</p>
+            </a>
+
+            <a href="https://github.com/jiangshang-dev/redis-manager-desktop" target="_blank" rel="noopener" class="repo-card reveal">
+              <div class="repo-header">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/></svg>
+                <span class="repo-lang">TypeScript</span>
+              </div>
+              <h3>redis-manager-desktop</h3>
+              <p>Redis 连接管理桌面工具，支持多实例管理、数据浏览与可视化操作。</p>
+            </a>
+          </div>
+        </div>
+
         <div class="github-cta reveal">
           <a href="https://github.com/jiangshang-dev" target="_blank" rel="noopener" class="btn btn-primary">
             查看全部仓库 →
           </a>
+          <p class="cta-note">用得上就点个 Star。需要商用改造、上线部署，<a href="#services">直接找我</a>。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <h2 class="section-title">合作与外包</h2>
+        <p class="section-subtitle">Freelance &amp; Custom Development</p>
+        <p class="services-intro reveal">
+          业余时间承接软件项目：从零开发、开源项目二次开发、上线部署都可以聊。
+          驾考通和点餐系统本身就能直接跑起来，想按自己的业务改，会比从零做省很多。
+        </p>
+
+        <div class="service-grid">
+          <div class="service-card reveal">
+            <h3>软件外包开发</h3>
+            <p>Web 系统、管理后台、小程序、App、桌面端，从需求梳理到上线交付全流程负责。</p>
+          </div>
+          <div class="service-card reveal">
+            <h3>项目二次开发</h3>
+            <p>基于驾考通、点餐系统等开源项目做定制：加功能、改流程、对接支付短信与第三方接口。</p>
+          </div>
+          <div class="service-card reveal">
+            <h3>私有化部署</h3>
+            <p>Docker 打包、内网部署，MySQL / Redis / Nginx / MinIO 一套配齐，交付部署文档与运维说明。</p>
+          </div>
+          <div class="service-card reveal">
+            <h3>AI 应用落地</h3>
+            <p>AgentScope 智能体、MCP 工具接入、RAG 知识库、文档解析与多模态能力，按场景选型。</p>
+          </div>
+          <div class="service-card reveal">
+            <h3>小程序 &amp; 鸿蒙 App</h3>
+            <p>uni-app 一套代码多端发布；HarmonyOS 原生应用开发，含上架审核流程。</p>
+          </div>
+          <div class="service-card reveal">
+            <h3>企业官网</h3>
+            <p>Vue 3 官网模板快速上线，含产品、案例、新闻等页面，配套内容维护方式。</p>
+          </div>
+        </div>
+
+        <div class="wechat-card reveal">
+          <div class="wechat-info">
+            <h3>需求直接加微信</h3>
+            <p>扫码加我，备注「外包」或「二次开发」，简单说下功能范围和时间要求，我先给方案和报价。</p>
+            <ul class="wechat-list">
+              <li>支持远程协作，按阶段交付验收</li>
+              <li>可基于已有开源项目改造，成本更低</li>
+              <li>部署、培训、后续维护可一并约定</li>
+            </ul>
+            <p class="wechat-mail">不方便加微信也可以发邮件：<a href="mailto:1135365441@qq.com">1135365441@qq.com</a></p>
+          </div>
+          <div class="wechat-qr">
+            <img src="assets/wechat-qr.png" alt="微信二维码" loading="lazy" width="240" height="240">
+            <span>微信扫码，备注来意</span>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Contact -->
-    <section class="section section-alt" id="contact">
+    <section class="section" id="contact">
       <div class="container">
         <h2 class="section-title">联系我</h2>
         <p class="section-subtitle">Get In Touch</p>
@@ -389,6 +521,11 @@
             <div class="contact-icon">💻</div>
             <h3>GitHub</h3>
             <a href="https://github.com/jiangshang-dev" target="_blank" rel="noopener">@jiangshang-dev</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">💬</div>
+            <h3>微信</h3>
+            <a href="#services">扫码加好友 · 合作咨询</a>
           </div>
           <div class="contact-card">
             <div class="contact-icon">📝</div>
